@@ -1,0 +1,313 @@
+Berikut adalah kode HTML dan CSS yang diperbarui dengan menyisipkan link Tree, Instagram, dan Email Anda pada bagian kontak tanpa mengubah struktur dan styling kode sebelumnya.
+
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Pribadi - Adit</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #1e293b;
+            color: #fff;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #38bdf8;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: #fff;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: #0f172a;
+            border-bottom: 2px solid #38bdf8;
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+        }
+
+        /* Beranda */
+        .hero {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .hero h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            color: #0f172a;
+        }
+
+        /* Biodata Table */
+        .bio-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .bio-table tr {
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .bio-table td {
+            padding: 12px 8px;
+            vertical-align: top;
+        }
+
+        .bio-table td:first-child {
+            font-weight: bold;
+            width: 35%;
+            color: #475569;
+        }
+
+        /* Galeri */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .gallery-card {
+            background: #e2e8f0;
+            border-radius: 8px;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .gallery-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .gallery-card p {
+            padding: 10px;
+            font-size: 0.9rem;
+            color: #334155;
+        }
+
+        /* Kontak */
+        .contact-links {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #0284c7;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        .contact-btn:hover {
+            background-color: #0369a1;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+
+        /* Responsif Layar Kecil */
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            nav ul li {
+                margin: 0 10px;
+            }
+
+            .bio-table td {
+                display: block;
+                width: 100% !important;
+                padding: 4px 0;
+            }
+
+            .bio-table td:first-child {
+                border: none;
+                font-size: 0.9rem;
+                color: #0284c7;
+            }
+
+            .bio-table tr {
+                display: block;
+                margin-bottom: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo"><strong>Aditya Wiguna</strong></div>
+            <ul>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#biodata">Biodata</a></li>
+                <li><a href="#galeri">Galeri</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        
+        <!-- Beranda -->
+        <section id="home" class="hero">
+            <h1>Selamat Datang!</h1>
+            <p>Halo, saya <strong>Komang Aditya Wahyu Tri Wiguna</strong>. Ini adalah website pribadi sederhana saya untuk memperkenalkan diri serta membagikan kegiatan dan keahlian yang sedang saya tekuni.</p>
+        </section>
+
+        <!-- Biodata -->
+        <section id="biodata">
+            <h2>Biodata Diri</h2>
+            <table class="bio-table">
+                <tr>
+                    <td>Nama Lengkap</td>
+                    <td>Komang Aditya Wahyu Tri Wiguna</td>
+                </tr>
+                <tr>
+                    <td>Nama Panggilan</td>
+                    <td>Adit</td>
+                </tr>
+                <tr>
+                    <td>NIM</td>
+                    <td>2615051035</td>
+                </tr>
+                <tr>
+                    <td>No. Urut Kelompok</td>
+                    <td>03</td>
+                </tr>
+                <tr>
+                    <td>Nama Kelompok</td>
+                    <td>Integer</td>
+                </tr>
+                <tr>
+                    <td>Alamat Asal</td>
+                    <td>Banjar Dinas Kajekangin, Desa Kubutambahan</td>
+                </tr>
+                <tr>
+                    <td>Asal Sekolah</td>
+                    <td>SMA Negeri Bali Mandara</td>
+                </tr>
+                <tr>
+                    <td>Program Studi</td>
+                    <td>Pendidikan Teknik Informatika</td>
+                </tr>
+                <tr>
+                    <td>Hobi</td>
+                    <td>Bermain Game</td>
+                </tr>
+                <tr>
+                    <td>Alasan Memilih Jurusan TI & Prodi</td>
+                    <td>Agar bisa menjadi Web Developer</td>
+                </tr>
+                <tr>
+                    <td>Cita-cita</td>
+                    <td>Mencapai Financial Freedom</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Galeri -->
+        <section id="galeri">
+            <h2>Galeri Kegiatan</h2>
+            <div class="gallery-grid">
+                <div class="gallery-card">
+                    <img src="foto diri.jpeg" alt="Foto Diri 1">
+                    <p>Foto Diri Formal</p>
+                </div>
+                <div class="gallery-card">
+                    <img src="foto kelulusan.jpeg" alt="Foto Kelulusan 2">
+                    <p>Foto Kelulusan</p>
+                </div>
+                <div class="gallery-card">
+                    <img src="foto hobi.jpeg" alt="Foto Kegiatan 3">
+                    <p>Foto Hobi</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kontak -->
+        <section id="kontak">
+            <h2>Tautan & Kontak</h2>
+            <div class="contact-links">
+                <a href="mailto:komangaditya18.id@gmail.com" class="contact-btn">Email</a>
+                <a href="https://linktr.ee/KomangAdityaWahyuTri.Wiguna" target="_blank" class="contact-btn">Linktree</a>
+                <a href="https://www.instagram.com/aditya_1000000000000000000?igsh=aGYwOHJ0bmE2N3l4&igsi=aGYwOHJ0bmE2N3l4" target="_blank" class="contact-btn">Instagram</a>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Komang Aditya Wahyu Tri Wiguna. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
+
+```
